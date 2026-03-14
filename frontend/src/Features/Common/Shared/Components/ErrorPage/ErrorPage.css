@@ -1,0 +1,22 @@
+.error-page {
+  text-align: center;
+  border: 5px solid #6832c4;
+  box-shadow: #e7dfff 15px 15px;
+  /* text-shadow: rgb(243, 171, 171) 2px 2px; */
+  padding: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #6832c4;
+}
+.error-btn {
+  border-color: #6832c4;
+  color: #6832c4;
+}
+
+.error-btn:hover {
+  background-color: #5b2aaa;
+  border-color: #5b2aaa;
+  color: white;
+}

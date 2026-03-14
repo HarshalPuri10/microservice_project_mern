@@ -1,0 +1,235 @@
+.assign-control {
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+  }
+  /* Container */
+.patient-requests {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+}
+
+/* Header */
+.patient-requests h3 {
+  font-weight: 700;
+  letter-spacing: -0.2px;
+}
+
+/* Stat cards */
+.small-card {
+  border-radius: 12px;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+  min-height: 72px;
+}
+.small-card:hover {
+  box-shadow: 0 6px 20px rgba(34, 41, 47, 0.06);
+  transform: translateY(-4px);
+}
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+/* Table styles */
+.table thead th {
+  border-top: 0;
+  border-bottom: 1px solid #eef0f3;
+  font-weight: 600;
+}
+
+.table tbody tr:hover {
+  background-color: #fafcff;
+}
+
+/* avatar */
+.assignment-control-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: inline-block;
+}
+
+/* Specialty badge */
+.assignment-control-specialty-badge {
+  background: #eef3ff;
+  color: #4b6bd6;
+  border-radius: 12px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Status pills */
+.assignment-control-status-pill {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.78rem;
+}
+.assignment-control-status-pill.pending {
+  background: #fff7e6;
+  color: #d18f00;
+  border: 1px solid rgba(209, 143, 0, 0.12);
+}
+.assignment-control-status-pill.assigned {
+  background: #e8fff7;
+  color: #0f9d58;
+  border: 1px solid rgba(15, 157, 88, 0.12);
+}
+.assignment-control-status-pill.inactive {
+  background: #eef8ff;
+  color: #6832C4;
+  border: 1px solid rgba(11, 110, 253, 0.08);
+}
+
+/* Action buttons */
+.table .btn-link {
+  color: #6c57ff;
+  padding: 0 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.table .btn-link:hover {
+  text-decoration: underline;
+}
+
+/* Card footer */
+.card-footer {
+  background: #fff;
+  border-top: 1px solid #eef0f3;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+/* Filters card spacing */
+.card.p-3 .form-label {
+  margin-bottom: 6px;
+}
+
+/* Filter dropdown positioning */
+.card.p-3 {
+  position: relative;
+  z-index: 1000;
+}
+
+.form-select {
+  position: relative;
+  z-index: 1001;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .stat-icon {
+    width: 44px;
+    height: 44px;
+  }
+  
+  .card.p-3 {
+    position: relative;
+    z-index: 2000;
+  }
+  
+  .form-select {
+    position: relative;
+    z-index: 2001;
+  }
+  
+  .table thead {
+    display: none;
+  }
+  .table tbody tr {
+    display: block;
+    border-bottom: 1px solid #f1f3f6;
+  }
+  .table tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+  }
+  .table tbody td:first-child {
+    padding-top: 14px;
+  }
+  .card-footer .small {
+    font-size: 12px;
+  }
+}
+
+.assignment-control-assign-btn{
+  background-color: #6832C4;
+  color: white;
+  border-color: #6832C4;
+}
+.assignment-control-assign-btn:hover{
+  border-color: #6832C4;
+  color: #6832C4;
+}
+/* Pagination Styles */
+.pagination-wrapper {
+  padding: 1rem;
+  background-color: #f3efff;
+  border-radius: 0 0 12px 12px;
+}
+
+/* Search input wrapper */
+.assignment-control-search-wrapper {
+  position: relative;
+  width: 80%;
+  max-width: 300px;
+}
+
+.assignment-control-search-wrapper input {
+  padding-left: 36px;
+  box-sizing: border-box;
+}
+
+.assignment-control-search-wrapper .assignment-control-search-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.assignment-control-page-btn {
+  background-color: white;
+  color: #6832c4;
+  border: 1px solid #6832c4;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.assignment-control-page-btn:hover {
+  background-color: #ede6ff;
+}
+
+.assignment-control-custom-btn {
+  background-color: #6832c4;
+  color: white;
+  border: 1px solid #6832c4;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.assignment-control-custom-btn:disabled,
+.assignment-control-custom-btn[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+select.assignment-control-page-btn {
+  background-color: #ede6ff;
+  color: #6832c4;
+  border-color: #6832c4;
+}

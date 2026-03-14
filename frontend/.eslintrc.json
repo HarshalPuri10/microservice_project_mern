@@ -1,0 +1,39 @@
+{
+  "ignorePatterns": ["build/", "**/App.test.js"],
+  "extends": ["eslint:recommended", "plugin:react/recommended"],
+  "plugins": ["react"],
+  "parserOptions": {
+    "ecmaVersion": 2021,
+    "sourceType": "module",
+    "ecmaFeatures": {
+      "jsx": true
+    }
+  },
+  "env": {
+    "browser": true,
+    "es2021": true
+  },
+  "rules": {
+    // "indent": [
+    //     "error",
+    //     2
+    // ],
+    // "quotes": [
+    //     "error",
+    //     "double"
+    // ],
+    "semi": ["error", "always"],
+    "no-console": "warn",
+    "no-debugger": "warn",
+    "no-alert": "warn",
+    "comma-dangle": ["error", "always-multiline"],
+    "no-trailing-spaces": "error",
+    "eol-last": ["error", "always"],
+    "no-unused-vars": "warn",
+    "react/jsx-uses-react": "warn",
+    "react/jsx-uses-vars": "warn",
+    "react/react-in-jsx-scope": "warn",
+    "react/no-unescaped-entities": "warn",
+    "react/prop-types": "off"
+  }
+}

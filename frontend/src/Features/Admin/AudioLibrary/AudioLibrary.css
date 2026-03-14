@@ -1,0 +1,48 @@
+.category-container {
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+}
+.iconImage {
+  width: 100%;
+  height: 100%;
+  object-fit: "cover";
+  border-radius: 4px;
+}
+.icon-image-class {
+  width: 50px;
+  height: 50px;
+}
+.select-width-200 {
+  width: 200px !important;
+}
+
+
+.cancel-btn,
+.save-btn {
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.cancel-btn {
+  border: 1px solid #6832C4;
+  background: white;
+  color: #6832C4;
+}
+
+.cancel-btn:hover {
+  background-color: #f0f4ff;
+}
+
+.save-btn {
+  background: #6832C4;
+  color: white;
+  border: none;
+}
+
+.save-btn:hover {
+  background-color: #6832C4;
+}

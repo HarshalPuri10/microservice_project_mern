@@ -1,0 +1,129 @@
+.master-tabs-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+}
+
+.tabs-list {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-button {
+  padding: 10px 20px;
+  border: 1px solid #6832c4;
+  background-color: #fff;
+  color: #6832c4;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.tab-button.active {
+  background-color: #6832c4;
+  color: #fff;
+}
+
+.tab-content {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+}
+
+.cancel-btn,
+.save-btn {
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.cancel-btn {
+  border: 1px solid #6832c4;
+  background: white;
+  color: #6832c4;
+}
+
+.cancel-btn:hover {
+  background-color: #f0f4ff;
+}
+
+.save-btn {
+  background: #6832c4;
+  color: white;
+  border: none;
+}
+
+.save-btn:hover {
+  background-color: #6832c4;
+}
+
+/* Modal styles for high z-index */
+.modal-backdrop {
+  z-index: 9999 !important;
+}
+
+.modal {
+  z-index: 10000 !important;
+}
+
+.modal-dialog {
+  z-index: 10001 !important;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .master-tabs-container {
+    padding: 15px;
+    margin: 10px;
+  }
+  
+  .tabs-list {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .tab-button {
+    width: 100%;
+    padding: 12px 20px;
+    text-align: center;
+  }
+  
+  .tab-content {
+    padding: 15px;
+  }
+  
+  .cancel-btn,
+  .save-btn {
+    width: 100%;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .master-tabs-container {
+    padding: 10px;
+    margin: 5px;
+  }
+  
+  .tab-button {
+    padding: 14px 20px;
+    font-size: 16px;
+  }
+  
+  .tab-content {
+    padding: 12px;
+  }
+  
+  .cancel-btn,
+  .save-btn {
+    padding: 14px 20px;
+    font-size: 16px;
+    min-height: 44px;
+  }
+}

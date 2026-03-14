@@ -1,0 +1,105 @@
+.custom-btn {
+  background-color: #6832c4;
+  border-color: #6832c4;
+  color: white;
+}
+
+.custom-btn:hover {
+  background-color: #5b2aaa;
+  border-color: #5b2aaa;
+}
+.cancel-btn,
+.save-btn {
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.cancel-btn {
+  border: 1px solid #6832c4;
+  background: white;
+  color: #6832c4;
+}
+
+.cancel-btn:hover {
+  background-color: #f0f4ff;
+}
+
+.save-btn {
+  background: #6832c4;
+  color: white;
+  border: none;
+}
+
+.save-btn:hover {
+  background-color: #6832c4;
+}
+
+/* AI Diagnosis Modal/Popup */
+.ai-diagnosis-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.ai-diagnosis-content {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  z-index: 10000;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .cancel-btn,
+  .save-btn {
+    width: 100%;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+  }
+  
+  .ai-diagnosis-modal {
+    z-index: 10000;
+  }
+  
+  .ai-diagnosis-content {
+    width: 95%;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cancel-btn,
+  .save-btn {
+    padding: 14px 20px;
+    font-size: 16px;
+    min-height: 44px;
+  }
+  
+  .custom-btn {
+    width: 100%;
+    padding: 12px 20px;
+    min-height: 44px;
+  }
+  
+  .ai-diagnosis-content {
+    width: 100%;
+    height: 100vh;
+    border-radius: 0;
+    padding: 20px;
+  }
+}

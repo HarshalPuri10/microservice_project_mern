@@ -1,0 +1,297 @@
+.ai-card,
+.cpap-card {
+  background: #f9f9ff;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* Tooltip styling */
+.rem-tooltip {
+  background: #fff !important;
+  border: 1px solid #d5c3ff !important;
+  border-radius: 10px !important;
+  padding: 10px !important;
+  color: #220d0d !important;
+  box-shadow: 0px 4px 10px rgba(150, 118, 255, 0.2);
+}
+
+.aiReport-header {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.aiReport-date-filter {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.aiReport-date-filter label {
+  font-size: 14px;
+  color: #1f144a;
+  font-weight: 500;
+}
+
+.aiReport-date-filter input {
+  padding: 4px 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.aiReport-date-filter input:focus {
+  border-color: #6832c4;
+  box-shadow: 0 0 3px rgba(111, 66, 193, 0.3);
+}
+/* Section wrapper */
+.snoreHealthWrapper {
+  margin-top: 20px;
+}
+
+/* Title same style */
+.snoreHealthTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2d225a;
+  margin-bottom: 12px;
+}
+
+/* Card container EXACT but with LIGHT background */
+.snoreCard {
+  background: #ffffff; /* light background */
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+}
+
+/* Subtitle same style */
+.snoreSubtitle {
+  font-size: 14px;
+  color: #6b6b6b;
+  margin-bottom: 12px;
+}
+
+/* Metrics row */
+.snoreMetrics {
+  margin-top: 14px;
+  border-top: 1px solid #e8e8e8;
+  padding-top: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.metricValue {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2d225a;
+  text-align: center;
+}
+
+.metricLabel {
+  color: #787878;
+  font-size: 12px;
+  text-align: center;
+}
+
+.audio-player-card {
+  background: #ffffff;
+  padding: 18px 20px;
+  border-radius: 16px;
+  margin: 0 auto 25px auto;
+  width: 100%;
+  max-width: 800px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.audio-control {
+  width: 100%;
+  height: 40px;
+  outline: none;
+  border-radius: 10px;
+}
+
+.tooltip-label {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+/* Tooltip text */
+.tooltip-label:hover::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  top: -60px;               /* move above label */
+  left: 0;
+  background: #333;
+  color: #fff;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  width: 220px;             /* fixed width */
+  white-space: normal;       /* allow wrapping */
+  line-height: 1.3;
+  z-index: 999999;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.25);
+}
+
+.tooltip-right:hover::after {
+  left: 50%;
+  transform: translateX(-82%);
+}
+.snore-legend {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #333;
+  font-weight: 500;
+}
+
+.legend-dot {
+  width: 12px;         /* same as reference */
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* 🔴 Snoring */
+.legend-dot.red {
+  background-color: #ff3b30;
+}
+
+/* 🔵 Max Snore Point */
+.legend-dot.blue {
+  background-color: #007bff;
+}
+/*   Snore Clinical Interpretation Card */
+.snore-interpretation-card {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: #f6f4ff;
+  border: 1px solid #ded9ff;
+}
+
+.snore-interpretation-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #4a3483;
+  margin-bottom: 10px;
+}
+
+.snore-interpretation-row {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.snore-cause-list {
+  margin: 6px 0 0 16px;
+  padding: 0;
+  font-size: 13px;
+  color: #555;
+}
+
+.snore-cause-list li {
+  margin-bottom: 4px;
+}
+
+.snore-interpretation-summary {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #4b4b4b;
+  background: #ffffff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px dashed #b9b2ff;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .aiReport-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+  
+  .aiReport-date-filter {
+    justify-content: center;
+  }
+  
+  .snoreMetrics {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .snore-legend {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .audio-player-card {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ai-card,
+  .cpap-card,
+  .snoreCard {
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .snoreHealthTitle {
+    font-size: 18px;
+  }
+  
+  .metricValue {
+    font-size: 18px;
+  }
+  
+  .aiReport-date-filter input {
+    width: 100%;
+    margin-top: 5px;
+  }
+  
+  .snore-interpretation-card {
+    padding: 12px 15px;
+  }
+  
+  .audio-player-card {
+    padding: 12px;
+  }
+}
+.ci-block {
+  margin-bottom:12px;
+}
+
+.ci-label {
+  font-weight:600;
+  color:#5b3dc4;
+  display:block;
+  margin-bottom:4px;
+}
+
+.snore-interpretation-summary ul {
+  margin:4px 0 0 16px;
+}
+
+.snore-interpretation-summary li {
+  margin-bottom:3px;
+}

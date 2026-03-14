@@ -1,0 +1,189 @@
+.osa-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Cards */
+.osa-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px #e6e6e6;
+}
+
+.osa-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6e7c91;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.osa-main {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2a313c;
+}
+
+.osa-sub {
+  font-size: 14px;
+  color: #8592a3;
+}
+
+/* Risk Badge */
+.risk-badge {
+  margin: 10px 0;
+  padding: 8px 14px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 30px;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.risk-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* Scores Card */
+.osa-scores-card {
+  grid-column: span 2;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px #e6e6e6;
+}
+
+.score-row {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.score-box {
+  text-align: center;
+}
+
+.score-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.score-sub {
+  font-size: 12px;
+  color: #9aa6b6;
+}
+
+/* Circular Progress */
+.osa-score-circle {
+  width: 150px;
+  height: 150px;
+  margin: auto;
+  position: relative;
+}
+
+.progress {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inner-osa-score-circle {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.inner-osa-score-circle h3 {
+  font-size: 28px;
+  margin: 0;
+  color: #2a313c;
+}
+
+.inner-score-circle span {
+  font-size: 14px;
+  color: #6d7a8a;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .osa-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .osa-scores-card {
+    grid-column: span 1;
+  }
+  
+  .score-row {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .osa-card,
+  .osa-scores-card {
+    padding: 15px;
+  }
+  
+  .osa-score-circle {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .inner-osa-score-circle h3 {
+    font-size: 24px;
+  }
+  
+  .score-row {
+    gap: 20px;
+  }
+  
+  .risk-badge {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+}
+.osa-image-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.osa-image-box {
+  text-align: center;
+}
+
+.osa-image-box img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.osa-image-box span {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  color: #6b7280;
+}

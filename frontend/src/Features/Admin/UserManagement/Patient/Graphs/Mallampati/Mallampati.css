@@ -1,0 +1,272 @@
+.mallampati-wrapper {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  font-family: "Inter", sans-serif;
+}
+
+/* Card Base */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+}
+
+/* Main Card */
+.main-card {
+  grid-column: 1 / 2;
+}
+
+.section-label {
+  font-size: 13px;
+  color: #7a7a7a;
+}
+
+.class-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Confidence Ring */
+.confidence-ring {
+  position: relative;
+  width: 90px;
+  height: 90px;
+}
+
+.progress-ring {
+  transform: rotate(-90deg);
+}
+
+.ring-bg {
+  fill: none;
+  stroke: #e6e9ef;
+  stroke-width: 8;
+}
+
+.ring-progress {
+  fill: none;
+  stroke: #2f6fed;
+  stroke-width: 8;
+  stroke-dasharray: 238;
+  stroke-linecap: round;
+}
+
+.ring-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring-text strong {
+  font-size: 18px;
+}
+
+.ring-text span {
+  font-size: 11px;
+  color: #777;
+}
+
+/* Info Boxes */
+.info-row {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.info-box {
+  flex: 1;
+  background: #f8f9fb;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+.info-label {
+  font-size: 12px;
+  color: #8a8a8a;
+}
+
+.info-value {
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.green-dot {
+  position: relative;
+  padding-left: 16px;
+}
+
+.green-dot::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 8px;
+  height: 8px;
+  background: #2ecc71;
+  border-radius: 50%;
+}
+
+/* Structure */
+.structure-box {
+  background: #f8f9fb;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 16px;
+}
+
+/* Right Column */
+.side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.side-card {
+  height: fit-content;
+}
+
+.ma-card-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Risk */
+.risk-score {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.green-circle {
+  width: 10px;
+  height: 10px;
+  background: #2ecc71;
+  border-radius: 50%;
+}
+
+.muted-text {
+  font-size: 13px;
+  color: #777;
+}
+
+/* Metrics */
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 6px 0;
+}
+
+/* Recommendation */
+.recommendation-card {
+  grid-column: 1 / -1;
+}
+
+.recommendation-text {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+/* Dynamic dot for Risk Level */
+.ma-risk-dot {
+  position: relative;
+  padding-left: 16px;
+}
+
+.ma-risk-dot::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dot-color);
+}
+
+/* Risk Assessment circle */
+.ma-risk-circle {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.mallampati-image {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #e6e6e6;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .mallampati-wrapper {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .main-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .confidence-ring {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .info-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .side-column {
+    gap: 15px;
+  }
+  
+  .recommendation-card {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .card,
+  .side-card {
+    padding: 15px;
+  }
+  
+  .class-title {
+    font-size: 28px;
+  }
+  
+  .mallampati-image {
+    /* width: 100%; */
+    max-width: 180px;
+    height: auto;
+  }
+  
+  .confidence-ring {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .ring-text strong {
+    font-size: 14px;
+  }
+}

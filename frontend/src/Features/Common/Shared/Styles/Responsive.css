@@ -1,0 +1,350 @@
+/* Global Responsive Styles for AI Sleep Tracker */
+
+/* Base responsive utilities */
+* {
+  box-sizing: border-box;
+}
+
+/* Mobile-first approach */
+@media (max-width: 480px) {
+  /* Layout adjustments */
+  .layout-container {
+    flex-direction: column;
+  }
+  
+  .layout-main-section {
+    margin-left: 0 !important;
+    width: 100%;
+  }
+  
+  .layout-content {
+    padding: 10px !important;
+  }
+  
+  /* Header responsive */
+  .header-container {
+    padding: 0.5rem 1rem !important;
+    flex-wrap: wrap;
+  }
+  
+  .page-heading {
+    font-size: 1.2rem !important;
+  }
+  
+  .header-actions {
+    gap: 0.5rem !important;
+  }
+  
+  .search-wrapper {
+    width: 100%;
+    order: 3;
+    margin-top: 0.5rem;
+  }
+  
+  .search-input {
+    width: 100%;
+    font-size: 0.8rem;
+  }
+  
+  /* Form responsive */
+  .form-wrapper {
+    padding: 1rem !important;
+  }
+  
+  .form-container {
+    padding: 1.5rem !important;
+    margin: 0;
+  }
+  
+  .form-row {
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+  
+  .form-group {
+    min-width: 100% !important;
+  }
+  
+  .grid-block {
+    grid-template-columns: 1fr !important;
+  }
+  
+  /* Table responsive */
+  .reusable-table-wrapper {
+    padding: 10px !important;
+  }
+  
+  .table-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+  
+  .search-wrapper {
+    width: 100% !important;
+  }
+  
+  .table-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .custom-table {
+    min-width: 600px;
+  }
+  
+  .custom-table th,
+  .custom-table td {
+    padding: 8px 6px !important;
+    font-size: 0.8rem;
+  }
+  
+  /* Dashboard responsive */
+  .stats-grid {
+    grid-template-columns: 1fr !important;
+    gap: 15px !important;
+  }
+  
+  .stat-card {
+    padding: 15px !important;
+  }
+  
+  .stat-value {
+    font-size: 24px !important;
+  }
+  
+  .stat-icon {
+    width: 40px !important;
+    height: 40px !important;
+  }
+  
+  /* Modal responsive */
+  .modal-box {
+    width: 95% !important;
+    max-width: 350px;
+    margin: 0 10px;
+  }
+  
+  /* Button responsive */
+  .form-actions {
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+  
+  .cancel-btn,
+  .save-btn,
+  .form-button {
+    width: 100% !important;
+    padding: 12px !important;
+  }
+  
+  /* Navigation responsive */
+  .pagination {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px;
+  }
+  
+  .pagination-button {
+    padding: 6px 8px !important;
+    font-size: 0.8rem;
+  }
+}
+
+/* Tablet styles */
+@media (min-width: 481px) and (max-width: 768px) {
+  .layout-content {
+    padding: 15px !important;
+  }
+  
+  .header-container {
+    padding: 1rem 1.5rem !important;
+  }
+  
+  .page-heading {
+    font-size: 1.4rem !important;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  
+  .form-container {
+    padding: 2rem !important;
+  }
+  
+  .table-container {
+    overflow-x: auto;
+  }
+  
+  .custom-table {
+    min-width: 700px;
+  }
+}
+
+/* Large tablet/small desktop */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+  
+  .sidebar-container.open {
+    width: 200px !important;
+  }
+}
+
+/* Utility classes for responsive design */
+.mobile-hidden {
+  display: block;
+}
+
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-hidden {
+    display: none !important;
+  }
+  
+  .mobile-only {
+    display: block !important;
+  }
+}
+
+/* Touch-friendly elements */
+@media (max-width: 768px) {
+  button,
+  .btn,
+  .sidebar-item,
+  .dropdown-menu li {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  input,
+  select,
+  textarea {
+    min-height: 44px;
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+}
+
+/* Responsive text sizes */
+@media (max-width: 480px) {
+  h1 { font-size: 1.5rem !important; }
+  h2 { font-size: 1.3rem !important; }
+  h3 { font-size: 1.1rem !important; }
+  h4 { font-size: 1rem !important; }
+  
+  .form-title {
+    font-size: 1.3rem !important;
+  }
+  
+  .stat-title {
+    font-size: 0.8rem !important;
+  }
+}
+
+/* Responsive spacing */
+@media (max-width: 480px) {
+  .main-content {
+    padding: 15px !important;
+  }
+  
+  .main-form {
+    padding: 15px !important;
+    margin: 10px !important;
+  }
+  
+  .section-header {
+    padding: 15px !important;
+  }
+  
+  .appointments-card .card-body {
+    padding: 15px !important;
+  }
+}
+
+/* Responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsive containers */
+@media (max-width: 480px) {
+  .container,
+  .container-fluid {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+}
+
+/* Fix for appointment list on mobile */
+@media (max-width: 768px) {
+  .appointments-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  
+  .appointments-table thead,
+  .appointments-table tbody,
+  .appointments-table th,
+  .appointments-table td,
+  .appointments-table tr {
+    display: block;
+  }
+  
+  .appointments-table thead tr {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+  }
+  
+  .appointments-table tr {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    background: white;
+  }
+  
+  .appointments-table td {
+    border: none;
+    position: relative;
+    padding-left: 50% !important;
+    white-space: normal;
+    text-align: left;
+  }
+  
+  .appointments-table td:before {
+    content: attr(data-label) ": ";
+    position: absolute;
+    left: 6px;
+    width: 45%;
+    padding-right: 10px;
+    white-space: nowrap;
+    font-weight: bold;
+    color: #666;
+  }
+}
+
+/* Responsive sidebar overlay for mobile */
+@media (max-width: 480px) {
+  .sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1500;
+    display: none;
+  }
+  
+  .sidebar-overlay.show {
+    display: block;
+  }
+}

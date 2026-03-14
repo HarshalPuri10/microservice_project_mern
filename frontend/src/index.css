@@ -1,0 +1,26 @@
+/* index.css */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  display: block;
+}
+
+/* Import responsive styles */
+@import './Features/Common/Shared/Styles/Responsive.css';
+@import './Features/Common/Shared/Styles/MobileUtils.css';
+
+/* Base responsive meta viewport support */
+html {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}

@@ -1,0 +1,435 @@
+.sleep-diary-container {
+  background: #f9f9ff;
+  padding: 20px;
+  border-radius: 12px;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+.title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #1b1b3a;
+  margin-bottom: 15px;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: none;
+  background: #e3e3ff;
+  color: #444;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab-btn.active {
+  background: #7b5cff;
+  color: white;
+}
+
+.records-title {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #1b1b3a;
+}
+
+.records-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.record-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.record-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.12);
+}
+
+.record-date {
+  font-weight: 600;
+  color: #1b1b3a;
+}
+
+.record-duration {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+.open-icon {
+  font-size: 1.2rem;
+  color: #7b5cff;
+}
+
+.sleep-section {
+  background: #2b1d59;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.sleep-section h4 {
+  margin-top: 12px;
+  font-size: 1rem;
+}
+
+.notes-input {
+  width: 100%;
+  min-height: 60px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+  padding: 8px;
+  resize: none;
+  background: #3a2c6d;
+  color: #fff;
+}
+
+.sleep-report h4 {
+  margin-bottom: 10px;
+}
+
+.report-card {
+  display: flex;
+  background: #2b1d59;
+  border-radius: 12px;
+  padding: 16px;
+  gap: 12px;
+  align-items: center;
+}
+
+.circle-score {
+  width: 80px;
+  height: 80px;
+  background: conic-gradient(#7b5cff 70%, #3a2c6d 30%);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+.report-details p {
+  margin: 4px 0;
+  font-size: 0.85rem;
+}
+
+.continue-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: #7b5cff;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.continue-btn:hover {
+  background: #6c4ae0;
+}
+.record-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.12);
+    background-color: #e3e3ff;
+}
+.diary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.diary-date-filter {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.diary-date-filter label {
+  font-size: 14px;
+  color: #1f144a;
+  font-weight: 500;
+}
+
+.diary-date-filter input {
+  padding: 4px 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.diary-date-filter input:focus {
+  border-color: #6832c4;
+  box-shadow: 0 0 3px rgba(111, 66, 193, 0.3);
+}
+/* Background dim */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.35);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+  z-index: 3000;
+}
+
+/* Main Modal */
+.sleep-modal {
+  width: 65%;
+  max-height: 90vh;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 30px 40px;
+  overflow-y: auto;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Header */
+.modal-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: #6b46ff;
+  margin-bottom: 5px;
+}
+
+.modal-subtitle {
+  text-align: center;
+  font-size: 15px;
+  margin-bottom: 25px;
+  color: #444;
+}
+
+/* Cards */
+.assessment-card {
+  background: #fafaff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 25px;
+}
+
+/* Titles with icons */
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.section-title .icon {
+  margin-right: 8px;
+}
+
+/* Scrollable section only for Q&A */
+.assessment-scroll {
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+/* Hide scrollbar */
+.assessment-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.assessment-scroll::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+/* Q/A block */
+.qa-block {
+  margin-bottom: 18px;
+}
+
+.q-label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.q-answer {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+/* Notes */
+.notes-area {
+  width: 100%;
+  min-height: 90px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 12px;
+  background: #fff;
+}
+
+/* Sleep Report Gradient */
+.report-card {
+  background: linear-gradient(135deg, #6b46ff, #bf67ff);
+  color: white;
+  padding: 22px 25px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.report-title {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Report grid layout */
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.report-item .label {
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+.report-item .value {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 10px;
+}
+
+/* Close Button */
+.close-btn {
+  width: 100%;
+  padding: 14px;
+  background: #6b46ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.close-btn:hover {
+  background: #5a34d7;
+}
+.sleep-diary-container.empty {
+  min-height: 200px !important;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .diary-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+  
+  .diary-date-filter {
+    justify-content: center;
+  }
+  
+  .tab-buttons {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .sleep-modal {
+    width: 95%;
+    padding: 20px 25px;
+    margin: 20px;
+  }
+  
+  .report-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .modal-overlay {
+    padding-top: 20px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .sleep-diary-container {
+    padding: 15px;
+  }
+  
+  .title {
+    font-size: 1.2rem;
+  }
+  
+  .tab-btn {
+    padding: 6px 14px;
+    font-size: 14px;
+  }
+  
+  .record-card {
+    padding: 12px 15px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .sleep-modal {
+    width: 100%;
+    height: 100vh;
+    border-radius: 0;
+    padding: 20px;
+    margin: 0;
+  }
+  
+  .modal-title {
+    font-size: 22px;
+  }
+  
+  .section-title {
+    font-size: 16px;
+  }
+  
+  .assessment-scroll {
+    max-height: 200px;
+  }
+  
+  .circle-score {
+    width: 60px;
+    height: 60px;
+    font-size: 0.7rem;
+  }
+  
+  .diary-date-filter input {
+    width: 100%;
+    margin-top: 5px;
+  }
+}
